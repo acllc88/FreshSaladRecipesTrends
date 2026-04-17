@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fresh Salad Recipes Trends | Best Salads, Healthy Snacks & Breakfast Ideas</title>
+<meta name="description" content="Discover the best salads ever, healthy snacks, dinner recipes, breakfast ideas, and fresh salad recipes. Expert nutrition tips and easy healthy meals for every day.">
+<meta name="keywords" content="best salads ever, healthy snacks, healthy dinner recipes, breakfast, healthy breakfast, fresh salad recipes, fresh salad recipes trends">
+<meta property="og:title" content="Fresh Salad Recipes Trends | Healthy Eating Made Easy">
+<meta property="og:description" content="Discover the best salads, healthy snacks, dinner recipes, and breakfast ideas from nutrition experts.">
+<meta property="og:type" content="website">
+<meta name="google-site-verification" content="ygaJ3qkDLH6vRzYDwCQPpJN4u8h-9uQRNfhYGFgCSks" />
+<link rel="canonical" href="http://freshsaladrecipestrends.vercel.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "Fresh Salad Recipes Trends",
+  "url": "http://freshsaladrecipestrends.vercel.com",
+  "description": "Healthy recipes, nutrition tips, and meal ideas",
+  "blogPost": [
+    {"@type": "BlogPosting", "headline": "Best Salads Ever: 10 Recipes That Will Change How You Eat", "datePublished": "2024-04-17"},
+    {"@type": "BlogPosting", "headline": "Healthy Snacks: 15 Smart Choices for Every Craving", "datePublished": "2024-04-15"},
+    {"@type": "BlogPosting", "headline": "Healthy Dinner Recipes Ready in Under 30 Minutes", "datePublished": "2024-04-13"},
+    {"@type": "BlogPosting", "headline": "Breakfast: Why It Matters and How to Do It Right", "datePublished": "2024-04-11"},
+    {"@type": "BlogPosting", "headline": "Healthy Breakfast Ideas: 12 Energizing Morning Meals", "datePublished": "2024-04-09"},
+    {"@type": "BlogPosting", "headline": "Fresh Salad Recipes: Seasonal Bowls Full of Flavor", "datePublished": "2024-04-07"}
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --green: #2d6a4f;
+    --green-light: #52b788;
+    --green-pale: #d8f3dc;
+    --amber: #f4a261;
+    --amber-dark: #e76f51;
+    --cream: #faf7f2;
+    --dark: #1a1a1a;
+    --muted: #6b7280;
+    --border: #e5e0d8;
+    --white: #ffffff;
+    --red: #c1121f;
+    --teal: #0d9488;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    line-height: 1.7;
+  }
+
+  /* ── COOKIE BAR ── */
+  #cookie-bar {
+    position: fixed;
+    bottom: 0; left: 0; right: 0;
+    background: #1a2e22;
+    color: #e8f5e9;
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    z-index: 9999;
+    flex-wrap: wrap;
+    border-top: 2px solid var(--green-light);
+    box-shadow: 0 -4px 24px rgba(0,0,0,0.18);
+  }
+  #cookie-bar p {
+    font-size: 0.88rem;
+    line-height: 1.6;
+    flex: 1;
+    min-width: 220px;
+  }
+  #cookie-bar a { color: var(--green-light); text-decoration: underline; cursor: pointer; }
+  .cookie-buttons { display: flex; gap: 0.75rem; flex-shrink: 0; }
+  .btn-accept {
+    background: var(--green-light);
+    color: #0a1f13;
+    border: none;
+    padding: 0.55rem 1.4rem;
+    border-radius: 999px;
+    font-size: 0.88rem;
+    font-weight: 500;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+    transition: background 0.2s;
+  }
+  .btn-accept:hover { background: #40916c; color: white; }
+  .btn-decline {
+    background: transparent;
+    color: #a5d6a7;
+    border: 1px solid #4caf50;
+    padding: 0.55rem 1.2rem;
+    border-radius: 999px;
+    font-size: 0.88rem;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+    transition: all 0.2s;
+  }
+  .btn-decline:hover { background: rgba(255,255,255,0.08); }
+
+  /* ── PRIVACY POLICY MODAL ── */
+  #privacy-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+    z-index: 10000;
+    overflow-y: auto;
+    padding: 2rem 1rem;
+  }
+  #privacy-overlay.open { display: flex; align-items: flex-start; justify-content: center; }
+  .privacy-modal {
+    background: var(--white);
+    border-radius: 20px;
+    max-width: 760px;
+    width: 100%;
+    padding: 3rem;
+    position: relative;
+    margin: auto;
+  }
+  .privacy-modal h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: var(--dark);
+    margin-bottom: 0.5rem;
+  }
+  .privacy-modal .updated {
+    font-size: 0.82rem;
+    color: var(--muted);
+    margin-bottom: 2rem;
+    display: block;
+  }
+  .privacy-modal h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    color: var(--green);
+    margin: 1.75rem 0 0.5rem;
+  }
+  .privacy-modal p, .privacy-modal li {
+    font-size: 0.92rem;
+    color: #374151;
+    line-height: 1.85;
+    margin-bottom: 0.5rem;
+  }
+  .privacy-modal ul { padding-left: 1.25rem; margin-bottom: 0.75rem; }
+  .privacy-modal .close-btn {
+    position: absolute;
+    top: 1.25rem; right: 1.5rem;
+    background: var(--cream);
+    border: 1px solid var(--border);
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    font-size: 1.1rem;
+    cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    color: var(--dark);
+    transition: background 0.2s;
+  }
+  .privacy-modal .close-btn:hover { background: var(--border); }
+
+  /* ── NAV ── */
+  nav {
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    padding: 0 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+  }
+  .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    color: var(--green);
+    text-decoration: none;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+  .logo span { color: var(--amber-dark); }
+  nav ul { list-style: none; display: flex; gap: 1.5rem; }
+  nav ul a { text-decoration: none; color: var(--muted); font-size: 0.9rem; font-weight: 500; transition: color 0.2s; }
+  nav ul a:hover { color: var(--green); }
+
+  /* ── HERO ── */
+  .hero {
+    background: linear-gradient(135deg, #1b4332 0%, #2d6a4f 50%, #40916c 100%);
+    color: white;
+    padding: 5rem 2rem 4rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+  .hero-badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    padding: 0.3rem 1rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 5vw, 3.6rem);
+    line-height: 1.15;
+    max-width: 820px;
+    margin: 0 auto 1.5rem;
+    font-weight: 700;
+  }
+  .hero p {
+    font-size: 1.1rem;
+    opacity: 0.85;
+    max-width: 560px;
+    margin: 0 auto 2rem;
+    font-weight: 300;
+  }
+  .hero-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: var(--amber);
+    color: white;
+    padding: 0.8rem 2rem;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: background 0.2s, transform 0.2s;
+  }
+  .hero-cta:hover { background: var(--amber-dark); transform: translateY(-2px); }
+
+  /* ── CATEGORIES ── */
+  .categories {
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    padding: 1rem 2rem;
+    display: flex;
+    gap: 0.75rem;
+    overflow-x: auto;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .cat-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.4rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    font-size: 0.85rem;
+    color: var(--muted);
+    text-decoration: none;
+    background: var(--white);
+    transition: all 0.2s;
+    white-space: nowrap;
+  }
+  .cat-pill:hover, .cat-pill.active {
+    background: var(--green-pale);
+    border-color: var(--green-light);
+    color: var(--green);
+  }
+
+  /* ── CONTAINER ── */
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+  }
+  .section-label {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  .section-label h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--dark);
+    white-space: nowrap;
+  }
+  .section-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  /* ── FEATURED CARD ── */
+  .featured-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--white);
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    margin-bottom: 3rem;
+    min-height: 480px;
+  }
+  .featured-img {
+    background: linear-gradient(135deg, #2d6a4f, #40916c, #74c69d);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 7rem;
+  }
+  .featured-body {
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .tag {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    margin-bottom: 1rem;
+  }
+  .tag-green { background: var(--green-pale); color: var(--green); }
+  .tag-amber { background: #fff3e0; color: #e65100; }
+  .tag-teal  { background: #e0f7fa; color: #006064; }
+  .tag-red   { background: #fce4ec; color: #880e4f; }
+
+  .featured-body h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.9rem;
+    line-height: 1.25;
+    margin-bottom: 1rem;
+  }
+  .featured-body p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1.5rem; line-height: 1.8; }
+  .article-meta { display: flex; align-items: center; gap: 1rem; font-size: 0.8rem; color: var(--muted); margin-bottom: 1.5rem; flex-wrap: wrap; }
+  .read-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: var(--green);
+    color: white;
+    padding: 0.7rem 1.5rem;
+    border-radius: 999px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    width: fit-content;
+    transition: background 0.2s, transform 0.2s;
+  }
+  .read-btn:hover { background: #1b4332; transform: translateY(-2px); }
+
+  /* ── ARTICLE CONTENT HELPERS ── */
+  .article-content h3 { font-family: 'Playfair Display', serif; font-size: 1.1rem; margin: 1.2rem 0 0.5rem; }
+  .article-content p  { color: var(--muted); font-size: 0.9rem; line-height: 1.75; margin-bottom: 0.75rem; }
+  .recipe-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+    margin: 0.5rem 0 1rem;
+  }
+  .recipe-list li { display: flex; align-items: flex-start; gap: 0.5rem; font-size: 0.88rem; }
+  .recipe-list li::before { content: '✦'; color: var(--green-light); font-size: 0.7rem; margin-top: 0.25rem; flex-shrink: 0; }
+  .nutrition-strip { display: flex; gap: 0.75rem; flex-wrap: wrap; margin: 1rem 0; }
+  .nut-badge { background: var(--cream); border: 1px solid var(--border); border-radius: 8px; padding: 0.4rem 0.75rem; font-size: 0.8rem; }
+  .nut-badge strong { color: var(--green); display: block; font-size: 1rem; }
+  .tip-box {
+    background: var(--green-pale);
+    border-left: 3px solid var(--green-light);
+    border-radius: 0 8px 8px 0;
+    padding: 0.75rem 1rem;
+    font-size: 0.88rem;
+    color: var(--green);
+    margin: 1rem 0;
+    font-style: italic;
+  }
+
+  /* ── ARTICLE GRID ── */
+  .article-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 1.5rem; margin-bottom: 3rem; }
+  .article-card {
+    background: var(--white);
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    transition: transform 0.25s, box-shadow 0.25s;
+    display: flex;
+    flex-direction: column;
+  }
+  .article-card:hover { transform: translateY(-4px); box-shadow: 0 16px 48px rgba(0,0,0,0.08); }
+  .card-img { height: 180px; display: flex; align-items: center; justify-content: center; font-size: 4rem; }
+  .card-img.bg-1 { background: linear-gradient(135deg, #52b788, #1b4332); }
+  .card-img.bg-2 { background: linear-gradient(135deg, #f4a261, #c0392b); }
+  .card-img.bg-3 { background: linear-gradient(135deg, #0d9488, #065f46); }
+  .card-img.bg-4 { background: linear-gradient(135deg, #f59e0b, #b45309); }
+  .card-img.bg-5 { background: linear-gradient(135deg, #ec4899, #7c3aed); }
+  .card-img.bg-6 { background: linear-gradient(135deg, #84cc16, #15803d); }
+  .card-body { padding: 1.5rem; flex: 1; display: flex; flex-direction: column; }
+  .card-body h3 { font-family: 'Playfair Display', serif; font-size: 1.2rem; margin-bottom: 0.6rem; line-height: 1.3; }
+  .card-body > p { color: var(--muted); font-size: 0.88rem; line-height: 1.7; margin-bottom: 1rem; flex: 1; }
+  .card-footer { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 1rem; border-top: 1px solid var(--border); }
+  .card-footer span { font-size: 0.78rem; color: var(--muted); }
+  .card-link { font-size: 0.85rem; color: var(--green); text-decoration: none; font-weight: 500; display: flex; align-items: center; gap: 0.3rem; }
+  .card-link:hover { text-decoration: underline; }
+
+  /* ── FULL ARTICLES ── */
+  .full-article { background: var(--white); border-radius: 20px; border: 1px solid var(--border); padding: 3rem; margin-bottom: 2rem; }
+  .full-article h2 { font-family: 'Playfair Display', serif; font-size: 2rem; margin-bottom: 0.5rem; line-height: 1.2; }
+  .full-article .intro { font-size: 1.05rem; color: var(--muted); line-height: 1.8; margin: 1rem 0 1.5rem; border-left: 3px solid var(--green-light); padding-left: 1rem; }
+  .full-article h3 { font-family: 'Playfair Display', serif; font-size: 1.3rem; margin: 2rem 0 0.75rem; }
+  .full-article p { color: #374151; font-size: 0.95rem; line-height: 1.85; margin-bottom: 1rem; }
+
+  .recipe-card-inline { background: var(--cream); border-radius: 12px; border: 1px solid var(--border); padding: 1.25rem 1.5rem; margin: 1rem 0; }
+  .recipe-card-inline h4 { font-family: 'Playfair Display', serif; font-size: 1.05rem; margin-bottom: 0.5rem; }
+  .recipe-card-inline p { font-size: 0.88rem; color: var(--muted); margin-bottom: 0.5rem; }
+  .recipe-steps { counter-reset: step; list-style: none; margin: 0.5rem 0 0; }
+  .recipe-steps li { counter-increment: step; display: flex; gap: 0.75rem; font-size: 0.88rem; margin-bottom: 0.5rem; align-items: flex-start; }
+  .recipe-steps li::before { content: counter(step); background: var(--green); color: white; width: 20px; height: 20px; border-radius: 50%; font-size: 0.75rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-weight: 500; margin-top: 2px; }
+  .ingredients-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem; margin: 0.5rem 0 1rem; }
+  .ingredients-grid span { font-size: 0.88rem; display: flex; align-items: center; gap: 0.4rem; }
+  .ingredients-grid span::before { content: '·'; color: var(--green-light); font-size: 1.2rem; }
+
+  .benefits-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+  .benefit-item { background: var(--cream); border-radius: 12px; padding: 1rem; border: 1px solid var(--border); text-align: center; }
+  .benefit-item .icon { font-size: 1.8rem; margin-bottom: 0.5rem; }
+  .benefit-item h4 { font-size: 0.9rem; font-weight: 500; margin-bottom: 0.25rem; }
+  .benefit-item p { font-size: 0.8rem; color: var(--muted); margin: 0; }
+
+  /* ── NEWSLETTER ── */
+  .newsletter { background: linear-gradient(135deg, #1b4332, #2d6a4f); border-radius: 20px; padding: 3rem; text-align: center; margin: 3rem 0; color: white; }
+  .newsletter h2 { font-family: 'Playfair Display', serif; font-size: 2rem; margin-bottom: 0.75rem; }
+  .newsletter p { opacity: 0.8; margin-bottom: 1.5rem; font-size: 0.95rem; }
+  .newsletter-form { display: flex; gap: 0.75rem; max-width: 440px; margin: 0 auto; }
+  .newsletter-form input { flex: 1; padding: 0.75rem 1.25rem; border: none; border-radius: 999px; font-size: 0.9rem; font-family: 'DM Sans', sans-serif; outline: none; }
+  .newsletter-form button { background: var(--amber); color: white; border: none; padding: 0.75rem 1.5rem; border-radius: 999px; font-size: 0.9rem; font-weight: 500; cursor: pointer; font-family: 'DM Sans', sans-serif; transition: background 0.2s; white-space: nowrap; }
+  .newsletter-form button:hover { background: var(--amber-dark); }
+
+  /* ── FOOTER ── */
+  footer { background: var(--dark); color: rgba(255,255,255,0.6); padding: 3rem 2rem 2rem; margin-top: 4rem; }
+  .footer-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; margin-bottom: 2rem; }
+  .footer-brand .logo { color: #74c69d; }
+  .footer-brand p { font-size: 0.88rem; margin-top: 0.75rem; line-height: 1.6; }
+  footer h4 { color: white; font-size: 0.9rem; font-weight: 500; margin-bottom: 1rem; }
+  footer ul { list-style: none; }
+  footer ul li { margin-bottom: 0.5rem; }
+  footer ul a, footer ul button.link-btn { color: rgba(255,255,255,0.5); text-decoration: none; font-size: 0.85rem; background: none; border: none; cursor: pointer; padding: 0; font-family: 'DM Sans', sans-serif; }
+  footer ul a:hover, footer ul button.link-btn:hover { color: var(--green-light); }
+  .footer-bottom { max-width: 1200px; margin: 0 auto; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.1); display: flex; justify-content: space-between; font-size: 0.8rem; flex-wrap: wrap; gap: 1rem; }
+  .footer-bottom button.link-btn { color: var(--green-light); text-decoration: underline; background: none; border: none; cursor: pointer; font-size: 0.8rem; font-family: 'DM Sans', sans-serif; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 768px) {
+    .featured-card { grid-template-columns: 1fr; }
+    .featured-img { height: 200px; font-size: 5rem; }
+    .featured-body { padding: 2rem; }
+    .article-grid { grid-template-columns: 1fr; }
+    .footer-inner { grid-template-columns: 1fr 1fr; gap: 2rem; }
+    .newsletter-form { flex-direction: column; }
+    nav ul { display: none; }
+    .full-article { padding: 2rem 1.5rem; }
+    .privacy-modal { padding: 2rem 1.5rem; }
+    #cookie-bar { flex-direction: column; align-items: flex-start; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════
+     COOKIE CONSENT BAR
+══════════════════════════════════════════ -->
+<div id="cookie-bar" role="region" aria-label="Cookie consent">
+  <p>
+    &#127850; We use cookies to improve your experience, analyse site traffic, and serve relevant content.
+    By clicking <strong>Accept All</strong> you agree to our use of cookies. Read our
+    <a onclick="openPrivacy()" role="button" tabindex="0">Privacy Policy</a> for details.
+  </p>
+  <div class="cookie-buttons">
+    <button class="btn-decline" onclick="closeCookieBar()">Decline</button>
+    <button class="btn-accept" onclick="acceptCookies()">Accept All</button>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     PRIVACY POLICY MODAL
+══════════════════════════════════════════ -->
+<div id="privacy-overlay" role="dialog" aria-modal="true" aria-labelledby="privacy-title">
+  <div class="privacy-modal">
+    <button class="close-btn" onclick="closePrivacy()" aria-label="Close privacy policy">&#x2715;</button>
+    <h1 id="privacy-title">Privacy Policy</h1>
+    <span class="updated">Last updated: April 17, 2024 &nbsp;|&nbsp; freshsaladrecipestrends.com</span>
+
+    <p>Welcome to <strong>Fresh Salad Recipes Trends</strong> ("we", "us", or "our"). We are committed to protecting your personal information and your right to privacy. This Privacy Policy explains what information we collect, how we use it, and what rights you have in relation to it.</p>
+
+    <h2>1. Information We Collect</h2>
+    <p>We collect information you voluntarily provide to us (such as your email address when subscribing to our newsletter) and information automatically collected when you visit our site:</p>
+    <ul>
+      <li><strong>Usage Data:</strong> Pages visited, time on site, referring URLs, browser type, device type, and IP address (anonymised where possible).</li>
+      <li><strong>Cookies &amp; Tracking:</strong> We use first-party and third-party cookies for analytics, functionality, and advertising. See Section 4 for full details.</li>
+      <li><strong>Email Address:</strong> Collected only when you subscribe to our newsletter. We never share or sell your email.</li>
+    </ul>
+
+    <h2>2. How We Use Your Information</h2>
+    <p>We use the information we collect to:</p>
+    <ul>
+      <li>Operate, maintain, and improve our website and content</li>
+      <li>Send you newsletters and recipe updates (only with your explicit consent)</li>
+      <li>Analyse site traffic and user behaviour to improve your experience</li>
+      <li>Comply with legal obligations</li>
+      <li>Detect and prevent fraud or abuse</li>
+    </ul>
+
+    <h2>3. Legal Basis for Processing (GDPR)</h2>
+    <p>If you are located in the European Economic Area, our legal bases for processing your personal data are:</p>
+    <ul>
+      <li><strong>Consent</strong> — for cookies and newsletter subscription</li>
+      <li><strong>Legitimate Interests</strong> — for site analytics and security</li>
+      <li><strong>Legal Obligation</strong> — where required by law</li>
+    </ul>
+
+    <h2>4. Cookies Policy</h2>
+    <p>We use the following categories of cookies:</p>
+    <ul>
+      <li><strong>Essential Cookies:</strong> Required for the site to function (e.g. cookie consent state). Cannot be disabled.</li>
+      <li><strong>Analytics Cookies:</strong> Help us understand how visitors interact with our site (e.g. Google Analytics). Enabled only with your consent.</li>
+      <li><strong>Marketing Cookies:</strong> Used to show relevant advertisements (e.g. Google AdSense). Enabled only with your consent.</li>
+    </ul>
+    <p>You can manage your cookie preferences at any time by clicking "Decline" on the cookie banner or adjusting your browser settings. Note that disabling cookies may affect site functionality.</p>
+
+    <h2>5. Third-Party Services</h2>
+    <p>We may use third-party services including Google Analytics, Google AdSense, and email service providers. These services may set their own cookies and collect data according to their own privacy policies. We encourage you to review those policies.</p>
+
+    <h2>6. Data Retention</h2>
+    <p>We retain your email address for as long as you remain subscribed to our newsletter. Analytics data is retained for up to 26 months. You may request deletion of your data at any time.</p>
+
+    <h2>7. Your Rights</h2>
+    <p>Under applicable data protection law, you have the right to:</p>
+    <ul>
+      <li>Access the personal data we hold about you</li>
+      <li>Request correction of inaccurate data</li>
+      <li>Request deletion of your data ("right to be forgotten")</li>
+      <li>Object to or restrict processing</li>
+      <li>Withdraw consent at any time (without affecting past processing)</li>
+      <li>Lodge a complaint with your local data protection authority</li>
+    </ul>
+
+    <h2>8. Data Security</h2>
+    <p>We implement appropriate technical and organisational measures to protect your personal data against unauthorised access, alteration, disclosure, or destruction. However, no internet transmission is 100% secure, and we cannot guarantee absolute security.</p>
+
+    <h2>9. Children's Privacy</h2>
+    <p>Our site is not directed to children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has provided us with personal data, please contact us and we will delete it.</p>
+
+    <h2>10. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. We will notify you of significant changes by posting the new policy on this page with an updated date. Continued use of the site after changes constitutes acceptance of the revised policy.</p>
+
+    <h2>11. Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy or your personal data, please contact us at:<br>
+    <strong>privacy@freshsaladrecipestrends.com</strong></p>
+
+    <br>
+    <button class="btn-accept" onclick="closePrivacy()" style="width:100%;">Close &amp; Return to Site</button>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     NAV
+══════════════════════════════════════════ -->
+<nav>
+  <a href="freshsaladrecipestrends.html" class="logo">FreshSalad<span>RecipesTrends</span></a>
+  <ul>
+    <li><a href="#salads">Salads</a></li>
+    <li><a href="#snacks">Snacks</a></li>
+    <li><a href="#dinner">Dinner</a></li>
+    <li><a href="#breakfast">Breakfast</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="sitemap.html">Sitemap</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-badge">&#127807; Expert Nutrition &amp; Seasonal Recipes</div>
+  <h1>Fresh Salad Recipes Trends —<br><em>Eat Well Every Day</em></h1>
+  <p>Real recipes, real nutrition science, real results. From the best salads ever to healthy breakfasts that power your morning.</p>
+  <a href="#articles" class="hero-cta">Explore Recipes &#8595;</a>
+</section>
+
+<!-- CATEGORIES -->
+<div class="categories">
+  <a href="#salads" class="cat-pill active">&#129367; Best Salads</a>
+  <a href="#snacks" class="cat-pill">&#127820; Healthy Snacks</a>
+  <a href="#dinner" class="cat-pill">&#127869; Dinner Recipes</a>
+  <a href="#breakfast" class="cat-pill">&#127860; Breakfast</a>
+  <a href="#healthy-breakfast" class="cat-pill">&#129369; Healthy Breakfast</a>
+  <a href="#fresh-salads" class="cat-pill">&#129344; Fresh Salads</a>
+</div>
+
+<div class="container" id="articles">
+
+  <div class="section-label"><h2>&#127807; Featured This Week</h2></div>
+
+  <!-- FEATURED — BEST SALADS EVER -->
+  <article id="salads" class="featured-card">
+    <div class="featured-img">&#129367;</div>
+    <div class="featured-body">
+      <span class="tag tag-green">&#11088; Editor's Pick</span>
+      <div class="article-meta">
+        <span>&#128197; April 17, 2024</span>
+        <span>&#9202; 8 min read</span>
+        <span>&#128077; 4.9 / 5</span>
+      </div>
+      <h2>Best Salads Ever: 10 Recipes That Will Change How You Eat</h2>
+      <p>Forget limp lettuce and dry croutons. These are the best salads ever made — vibrant, filling, and packed with nutrients that your body will thank you for. Each one is built on a foundation of real whole foods, bold dressings, and satisfying textures.</p>
+      <div class="article-content">
+        <h3>Why These Salads Are Different</h3>
+        <p>Most salads fail because they treat greens as filler. Our approach flips the script: every ingredient earns its place. Protein, healthy fat, fiber, and phytonutrients in every bowl.</p>
+        <ul class="recipe-list">
+          <li>Greek Quinoa Powerhouse Bowl</li>
+          <li>Mango Avocado Black Bean Salad</li>
+          <li>Roasted Sweet Potato &amp; Kale</li>
+          <li>Mediterranean Chickpea Crunch</li>
+          <li>Thai Peanut Noodle Salad</li>
+          <li>Grilled Peach &amp; Arugula Salad</li>
+          <li>Buffalo Cauliflower Caesar</li>
+          <li>Watermelon Feta Mint Bowl</li>
+          <li>Asian Sesame Edamame Salad</li>
+          <li>Smoked Salmon &amp; Beet Stack</li>
+        </ul>
+        <div class="tip-box">"Add a tablespoon of hemp seeds to any salad for 10g of complete protein without changing the flavor."</div>
+      </div>
+      <a href="#best-salads-full" class="read-btn">Read Full Article &#8594;</a>
+    </div>
+  </article>
+
+  <div class="section-label"><h2>&#127820; All Articles</h2></div>
+
+  <div class="article-grid">
+
+    <!-- HEALTHY SNACKS -->
+    <article id="snacks" class="article-card">
+      <div class="card-img bg-2">&#127820;</div>
+      <div class="card-body">
+        <span class="tag tag-amber">Snack Smart</span>
+        <h3>Healthy Snacks: 15 Smart Choices for Every Craving</h3>
+        <p>Whether you need something crunchy, sweet, or savory between meals, these 15 healthy snacks are nutritionist-approved, easy to prep, and genuinely satisfying. No more reaching for chips out of boredom.</p>
+        <div class="nutrition-strip">
+          <div class="nut-badge"><strong>&lt;200</strong> Calories</div>
+          <div class="nut-badge"><strong>High</strong> Protein</div>
+          <div class="nut-badge"><strong>Low</strong> Sugar</div>
+        </div>
+        <div class="card-footer">
+          <span>&#9202; 6 min read</span>
+          <a href="#snacks-full" class="card-link">Read more &#8594;</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- HEALTHY DINNER -->
+    <article id="dinner" class="article-card">
+      <div class="card-img bg-3">&#127869;</div>
+      <div class="card-body">
+        <span class="tag tag-teal">Quick Dinners</span>
+        <h3>Healthy Dinner Recipes Ready in Under 30 Minutes</h3>
+        <p>Weeknight dinners don't have to be boring or bad for you. These healthy dinner recipes come together in 30 minutes or less, using ingredients you probably already have, delivering serious flavor without the guilt.</p>
+        <div class="nutrition-strip">
+          <div class="nut-badge"><strong>30</strong> Min or less</div>
+          <div class="nut-badge"><strong>High</strong> Fiber</div>
+          <div class="nut-badge"><strong>Balanced</strong> Macros</div>
+        </div>
+        <div class="card-footer">
+          <span>&#9202; 7 min read</span>
+          <a href="#dinner-full" class="card-link">Read more &#8594;</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- BREAKFAST -->
+    <article id="breakfast" class="article-card">
+      <div class="card-img bg-4">&#127860;</div>
+      <div class="card-body">
+        <span class="tag tag-amber">Morning Fuel</span>
+        <h3>Breakfast: Why It Matters and How to Do It Right</h3>
+        <p>Research consistently shows that people who eat breakfast make better food choices throughout the day, have sharper concentration, and maintain healthier body weights. Here's exactly what to eat and why.</p>
+        <div class="nutrition-strip">
+          <div class="nut-badge"><strong>Proven</strong> Science</div>
+          <div class="nut-badge"><strong>Boosts</strong> Focus</div>
+          <div class="nut-badge"><strong>Steady</strong> Energy</div>
+        </div>
+        <div class="card-footer">
+          <span>&#9202; 9 min read</span>
+          <a href="#breakfast-full" class="card-link">Read more &#8594;</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- FRESH SALADS -->
+    <article id="fresh-salads" class="article-card">
+      <div class="card-img bg-6">&#129344;</div>
+      <div class="card-body">
+        <span class="tag tag-green">Seasonal</span>
+        <h3>Fresh Salad Recipes: Seasonal Bowls Full of Flavor</h3>
+        <p>Using seasonal produce isn't just about taste — it's about getting maximum nutrition at peak freshness. These fresh salad recipes rotate with the seasons, so you always have something new and vibrant to look forward to.</p>
+        <div class="nutrition-strip">
+          <div class="nut-badge"><strong>Seasonal</strong> Produce</div>
+          <div class="nut-badge"><strong>Anti-</strong>Inflammatory</div>
+          <div class="nut-badge"><strong>No</strong> Processed</div>
+        </div>
+        <div class="card-footer">
+          <span>&#9202; 5 min read</span>
+          <a href="#fresh-salads-full" class="card-link">Read more &#8594;</a>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <!-- ── BEST SALADS FULL ── -->
+  <article id="best-salads-full" class="full-article">
+    <span class="tag tag-green">&#11088; Best Salads Ever</span>
+    <h2>Best Salads Ever: 10 Recipes That Will Change How You Eat</h2>
+    <p class="intro">The world's best salads share one secret: balance. You need crunch, creaminess, freshness, and a dressing that ties it all together. Here are 10 recipes that prove salads can be a complete, satisfying meal.</p>
+    <div class="article-meta">
+      <span>&#128197; April 17, 2024</span><span>&#9202; 8 min read</span><span>&#128101; By Emma Richardson, RD</span>
+    </div>
+    <p>The biggest myth in nutrition is that salads are diet food — bland, unsatisfying, something you force yourself to eat. The 10 recipes below destroy that myth entirely. They are filling because they contain healthy fats and protein. They are exciting because every bite has multiple textures. And they are healthy because whole plants are packed with vitamins, minerals, and antioxidants your body genuinely needs.</p>
+    <h3>1. Greek Quinoa Powerhouse Bowl</h3>
+    <p>Quinoa is the only plant food that contains all nine essential amino acids, making it a complete protein. Combined with chickpeas, cucumber, kalamata olives, cherry tomatoes, and crumbled feta, then dressed in a lemon-oregano vinaigrette, this is a Mediterranean dream. One bowl delivers roughly 18g of protein and 9g of fiber.</p>
+    <div class="recipe-card-inline">
+      <h4>&#128203; Quick Recipe</h4>
+      <p><strong>Ingredients (serves 2):</strong></p>
+      <div class="ingredients-grid">
+        <span>1 cup cooked quinoa</span><span>1 can chickpeas, drained</span>
+        <span>1 cucumber, diced</span><span>200g cherry tomatoes</span>
+        <span>80g kalamata olives</span><span>80g crumbled feta</span>
+        <span>3 tbsp olive oil</span><span>Juice of 2 lemons</span>
+      </div>
+      <ol class="recipe-steps">
+        <li>Combine quinoa, chickpeas, cucumber, and tomatoes in a large bowl.</li>
+        <li>Whisk together olive oil, lemon juice, salt, dried oregano, and a pinch of garlic powder.</li>
+        <li>Toss with the dressing, top with olives and feta. Serve immediately or refrigerate up to 3 days.</li>
+      </ol>
+    </div>
+    <h3>2. Mango Avocado Black Bean Salad</h3>
+    <p>The combination of creamy avocado, sweet mango, and earthy black beans is one of the great flavor marriages in food. Add some red onion, cilantro, a squeeze of lime, and a pinch of chili flakes. This salad is naturally vegan, requires zero cooking, and is ready in under 10 minutes.</p>
+    <h3>3. Roasted Sweet Potato &amp; Kale</h3>
+    <p>Roasting sweet potato transforms it — the natural sugars caramelize and the flesh becomes creamy. Paired with massaged kale, toasted pumpkin seeds, dried cranberries, and a tahini-lemon dressing, this salad works warm or cold and holds in the fridge for 4 days.</p>
+    <h3>4. Mediterranean Chickpea Crunch</h3>
+    <p>Chickpeas are a nutritional powerhouse — a single can delivers over 20g of protein and 15g of fiber. Roast them at 200°C for 25 minutes with olive oil and smoked paprika until wonderfully crispy. Toss with romaine, roasted red peppers, artichoke hearts, and a red wine vinaigrette.</p>
+    <div class="benefits-grid">
+      <div class="benefit-item"><div class="icon">&#129371;</div><h4>High in Fiber</h4><p>8–15g of dietary fiber per serving</p></div>
+      <div class="benefit-item"><div class="icon">&#128170;</div><h4>Plant Protein</h4><p>15–22g of protein per bowl</p></div>
+      <div class="benefit-item"><div class="icon">&#10024;</div><h4>Antioxidant Rich</h4><p>Colorful vegetables = diverse phytonutrients</p></div>
+      <div class="benefit-item"><div class="icon">&#127775;</div><h4>Meal Prep Ready</h4><p>Most keep 3–5 days refrigerated</p></div>
+    </div>
+    <div class="tip-box">"The #1 mistake people make with salads is under-dressing them. A good dressing emulsifies fat and acid, which actually helps your body absorb fat-soluble vitamins." — Emma Richardson, RD</div>
+  </article>
+
+  <!-- ── HEALTHY SNACKS FULL ── -->
+  <article id="snacks-full" class="full-article">
+    <span class="tag tag-amber">Snack Smart</span>
+    <h2>Healthy Snacks: 15 Smart Choices for Every Craving</h2>
+    <p class="intro">The right snack keeps blood sugar stable, supports energy levels, and satisfies cravings before they become binges. These 15 picks cover every situation.</p>
+    <div class="article-meta"><span>&#128197; April 15, 2024</span><span>&#9202; 6 min read</span><span>&#128101; By James Hollis, Sports Nutritionist</span></div>
+    <p>Strategic snacking between meals helps people consume fewer total calories, maintain energy levels, and make healthier choices at their next meal. The key word is "strategic." These snacks are.</p>
+    <h3>When You Need Something Crunchy</h3>
+    <p>Try roasted chickpeas (300g canned, tossed with olive oil, salt, and cumin, roasted at 200°C for 30 minutes), rice cakes with almond butter, or a small bag of mixed nuts with dark chocolate chips.</p>
+    <h3>When You Need Something Sweet</h3>
+    <p>Sliced apple with peanut butter, Greek yogurt with berries and honey, frozen grapes, or a small banana with walnuts all deliver natural sweetness with fiber or protein to slow absorption and prevent the sugar crash.</p>
+    <h3>When You Need Something Filling</h3>
+    <p>A hard-boiled egg with cherry tomatoes. Two Medjool dates stuffed with almond butter. A small bowl of edamame with sea salt. A whole grain crispbread topped with smashed avocado and everything bagel seasoning.</p>
+    <h3>The 15 Best Healthy Snacks Ranked</h3>
+    <ul class="recipe-list" style="grid-template-columns: 1fr;">
+      <li>Greek yogurt + mixed berries + honey (20g protein, probiotic-rich)</li>
+      <li>Apple + almond butter (fiber + healthy fat + natural sugar)</li>
+      <li>Roasted chickpeas (plant protein, crunchy, customizable)</li>
+      <li>Hard-boiled eggs + cherry tomatoes (complete protein, lycopene)</li>
+      <li>Edamame with sea salt (18g plant protein per cup)</li>
+      <li>Mixed nuts + 85% dark chocolate (heart-healthy fats + antioxidants)</li>
+      <li>Rice cake + avocado + chili flakes (whole grain + monounsaturated fat)</li>
+      <li>Celery + hummus (low calorie, high fiber)</li>
+      <li>Frozen grapes (natural sweetness, hydrating)</li>
+      <li>Banana + walnut (potassium + omega-3s)</li>
+      <li>Medjool dates stuffed with almond butter (iron, magnesium)</li>
+      <li>Cottage cheese + pineapple (high protein, digestive enzymes)</li>
+      <li>Whole grain crispbread + smashed avocado (fiber + vitamin E)</li>
+      <li>Smoothie: spinach + banana + protein powder + almond milk</li>
+      <li>Trail mix: pumpkin seeds + dried cranberries + almonds + coconut</li>
+    </ul>
+    <div class="tip-box">"Prepare snacks in advance on Sunday. Pre-portion them so the healthy choice is also the easy choice."</div>
+  </article>
+
+  <!-- ── HEALTHY DINNER FULL ── -->
+  <article id="dinner-full" class="full-article">
+    <span class="tag tag-teal">Quick Dinners</span>
+    <h2>Healthy Dinner Recipes Ready in Under 30 Minutes</h2>
+    <p class="intro">Healthy eating fails at dinner more than any other meal. These recipes fix that — fast, nutritious, and genuinely delicious.</p>
+    <div class="article-meta"><span>&#128197; April 13, 2024</span><span>&#9202; 7 min read</span><span>&#128101; By Sofia Martinez, Chef &amp; Nutritionist</span></div>
+    <p>With smart pantry staples and these recipes, you can have a genuinely nutritious dinner on the table in 30 minutes or less, every night of the week.</p>
+    <h3>Recipe 1: Lemon Herb Salmon with Asparagus</h3>
+    <p>Season a salmon fillet with lemon zest, dill, salt, and pepper. Roast at 220°C alongside asparagus drizzled in olive oil for 12–15 minutes. Serve with pre-cooked whole grains. Total active time: 8 minutes.</p>
+    <h3>Recipe 2: One-Pan Turmeric Chicken &amp; Vegetables</h3>
+    <p>Dice chicken breast, season with turmeric, cumin, coriander, and garlic. Sear in a hot pan for 6 minutes. Add frozen peas, cherry tomatoes, and coconut milk. Simmer 10 minutes. Serve over cauliflower rice.</p>
+    <div class="recipe-card-inline">
+      <h4>&#128203; One-Pan Turmeric Chicken</h4>
+      <p><strong>Ingredients (serves 2):</strong></p>
+      <div class="ingredients-grid">
+        <span>2 chicken breasts, diced</span><span>1 tsp turmeric</span>
+        <span>1 tsp cumin</span><span>200ml coconut milk</span>
+        <span>150g frozen peas</span><span>200g cherry tomatoes</span>
+        <span>2 garlic cloves, minced</span><span>1 tbsp olive oil</span>
+      </div>
+      <ol class="recipe-steps">
+        <li>Heat olive oil over high heat. Add chicken and spices; sear 6 minutes until golden.</li>
+        <li>Add garlic, cherry tomatoes, and peas. Stir 2 minutes.</li>
+        <li>Pour in coconut milk. Reduce heat and simmer 10 minutes. Season and serve.</li>
+      </ol>
+    </div>
+    <h3>Recipe 3: Black Bean &amp; Sweet Potato Tacos</h3>
+    <p>Roast cubed sweet potato with smoked paprika (200°C, 20 minutes). Warm black beans with cumin and lime. Load into corn tortillas with shredded cabbage, salsa, and Greek yogurt in place of sour cream.</p>
+    <h3>Recipe 4: Garlic Shrimp Zoodles</h3>
+    <p>Sauté shrimp in garlic butter with chili flakes for 3–4 minutes. Toss raw zoodles through for 60 seconds. Finish with fresh parsley and lemon. The whole dish takes 12 minutes and comes in under 350 calories.</p>
+    <div class="tip-box">"Keep your freezer stocked with shrimp, edamame, peas, and frozen salmon. These are the foundations of fast healthy dinners."</div>
+  </article>
+
+  <!-- ── BREAKFAST FULL ── -->
+  <article id="breakfast-full" class="full-article">
+    <span class="tag tag-amber">Morning Fuel</span>
+    <h2>Breakfast: Why It Matters and How to Do It Right</h2>
+    <p class="intro">Breakfast is the most skipped meal and the most misunderstood. It's not about eating the moment you wake up — it's about what you eat, when, and how it sets your metabolic tone for the day.</p>
+    <div class="article-meta"><span>&#128197; April 11, 2024</span><span>&#9202; 9 min read</span><span>&#128101; By Dr. Laura Chen, Registered Dietitian</span></div>
+    <p>What the evidence consistently shows is this: the quality of breakfast matters far more than the timing. A breakfast of white toast with jam and orange juice will spike blood sugar and crash your energy by mid-morning. A breakfast of eggs, vegetables, and whole grains will sustain your energy and focus for four to five hours.</p>
+    <h3>The Blood Sugar Foundation</h3>
+    <p>Refined carbohydrates cause a rapid rise in blood glucose, triggering a surge of insulin. When insulin clears the glucose quickly, blood sugar drops below baseline — this is the famous "mid-morning crash." Foods high in fiber, protein, and healthy fat slow glucose absorption, maintaining stable blood sugar and consistent mental energy.</p>
+    <h3>What a Perfect Breakfast Contains</h3>
+    <div class="benefits-grid">
+      <div class="benefit-item"><div class="icon">&#129379;</div><h4>Protein (20–30g)</h4><p>Eggs, Greek yogurt, smoked salmon, or tempeh</p></div>
+      <div class="benefit-item"><div class="icon">&#127807;</div><h4>Fiber (8–12g)</h4><p>Vegetables, berries, oats, or seeds for gut health</p></div>
+      <div class="benefit-item"><div class="icon">&#129361;</div><h4>Healthy Fat</h4><p>Avocado, olive oil, nuts, or full-fat dairy</p></div>
+      <div class="benefit-item"><div class="icon">&#127807;</div><h4>Complex Carbs</h4><p>Oats, sweet potato, whole grain — slow energy</p></div>
+    </div>
+    <h3>Is Skipping Breakfast Always Bad?</h3>
+    <p>Not necessarily. Intermittent fasting has legitimate metabolic benefits for some people. However, children and teenagers should always eat breakfast. Athletes performing morning training should eat before exercise. And anyone who crashes by 10am should take that as a sign their body needs morning fuel.</p>
+    <div class="tip-box">"Prepare overnight oats the night before. In the morning, breakfast is done before you've put the kettle on."</div>
+  </article>
+
+  <!-- ── HEALTHY BREAKFAST FULL ── -->
+  <article id="healthy-breakfast" class="full-article">
+    <span class="tag tag-red">Healthy Breakfast</span>
+    <h2>Healthy Breakfast Ideas: 12 Energizing Morning Meals</h2>
+    <p class="intro">These 12 healthy breakfast ideas are practical, quick, and built for real mornings. Each one delivers sustained energy, not a spike and crash.</p>
+    <div class="article-meta"><span>&#128197; April 9, 2024</span><span>&#9202; 7 min read</span><span>&#128101; By Emma Richardson, RD</span></div>
+    <p>A healthy breakfast doesn't have to take 45 minutes. The 12 options below range from 3-minute no-cook options to weekend recipes worth getting out of bed for.</p>
+    <h3>1. Overnight Oats with Chia &amp; Berries</h3>
+    <p>Combine 80g rolled oats, 1 tbsp chia seeds, 200ml oat milk, 100g Greek yogurt, and 1 tsp honey in a jar. Refrigerate overnight. Top with mixed berries in the morning. You get 15g of protein, 12g of fiber, and omega-3 fatty acids from the chia seeds. Prep time: 4 minutes.</p>
+    <h3>2. Scrambled Eggs with Spinach &amp; Avocado Toast</h3>
+    <p>Two eggs scrambled with a large handful of fresh spinach, served on a slice of sourdough with a quarter avocado. Around 24g of protein, a full serving of leafy greens, and heart-healthy monounsaturated fat.</p>
+    <h3>3. Greek Yogurt Parfait</h3>
+    <p>Layer 200g full-fat Greek yogurt with 40g of granola, a handful of blueberries, and a tablespoon each of hemp seeds and honey. The yogurt provides probiotics and 18g of protein. The blueberries contribute one of the highest antioxidant profiles of any fruit.</p>
+    <h3>4. Banana Protein Pancakes</h3>
+    <p>Mash one ripe banana with two eggs. Cook in a lightly oiled pan for 2–3 minutes per side. Top with peanut butter and raspberries. Natural sweetness without added sugar, complete protein from the eggs, and potassium from the banana.</p>
+    <h3>5–12. More Quick Healthy Breakfasts</h3>
+    <ul class="recipe-list" style="grid-template-columns: 1fr;">
+      <li><strong>Smoked salmon &amp; cream cheese bagel</strong> — omega-3s, protein, satisfying</li>
+      <li><strong>Chia pudding with mango</strong> — make in batches, 10g fiber per bowl</li>
+      <li><strong>Veggie omelette with feta</strong> — 3 eggs, any vegetables in your fridge</li>
+      <li><strong>Peanut butter banana smoothie</strong> — freeze bananas, blend with milk &amp; PB</li>
+      <li><strong>Cottage cheese with pineapple &amp; flaxseed</strong> — 25g protein, anti-inflammatory</li>
+      <li><strong>Avocado &amp; poached egg on rye</strong> — fiber, protein, brain-boosting fats</li>
+      <li><strong>Acai bowl</strong> — frozen acai, banana, almond milk, topped with granola</li>
+      <li><strong>Shakshuka</strong> — eggs poached in spiced tomato sauce, high lycopene</li>
+    </ul>
+    <div class="tip-box">"Batch cook on Sunday: hard-boil a dozen eggs and make overnight oats. Healthy breakfast becomes as fast as a protein bar — but far more nutritious."</div>
+  </article>
+
+  <!-- ── FRESH SALADS FULL ── -->
+  <article id="fresh-salads-full" class="full-article">
+    <span class="tag tag-green">&#129344; Fresh Salad Recipes</span>
+    <h2>Fresh Salad Recipes: Seasonal Bowls Full of Flavor</h2>
+    <p class="intro">Seasonal salads are more flavorful, more nutritious, and more sustainable. Here's how to eat with the seasons and make every salad feel exciting.</p>
+    <div class="article-meta"><span>&#128197; April 7, 2024</span><span>&#9202; 5 min read</span><span>&#128101; By Sofia Martinez, Chef &amp; Nutritionist</span></div>
+    <p>Produce picked at peak ripeness is measurably higher in vitamins and phytonutrients than produce shipped from thousands of miles away. These fresh salad recipes celebrate what each season offers.</p>
+    <h3>Spring: Asparagus, Pea &amp; Mint Salad</h3>
+    <p>Blanch asparagus for 90 seconds, refresh in ice water, slice on the diagonal. Combine with fresh peas, torn mint leaves, shaved pecorino, and a lemon-white wine vinaigrette. Light, bright, and unmistakably seasonal.</p>
+    <h3>Summer: Watermelon, Cucumber &amp; Halloumi Salad</h3>
+    <p>Cube seedless watermelon and cucumber. Pan-fry halloumi until golden. Combine with fresh mint, rocket, lime juice, honey, and chili. The contrast between sweet melon, salty cheese, and peppery rocket is one of summer's great pleasures.</p>
+    <div class="recipe-card-inline">
+      <h4>&#128203; Summer Watermelon &amp; Halloumi Salad</h4>
+      <p><strong>Ingredients (serves 4):</strong></p>
+      <div class="ingredients-grid">
+        <span>500g watermelon, cubed</span><span>1 large cucumber, cubed</span>
+        <span>250g halloumi, sliced</span><span>Large handful of rocket</span>
+        <span>Small bunch of mint</span><span>Juice of 2 limes</span>
+        <span>1 tbsp honey</span><span>½ tsp chili flakes</span>
+      </div>
+      <ol class="recipe-steps">
+        <li>Pan-fry halloumi slices over high heat, 2 minutes per side until golden. Set aside.</li>
+        <li>Combine watermelon, cucumber, rocket, and mint in a large bowl.</li>
+        <li>Whisk lime juice, honey, and chili flakes. Drizzle over salad, toss gently, top with halloumi.</li>
+      </ol>
+    </div>
+    <h3>Autumn: Roasted Beet, Walnut &amp; Goat Cheese Salad</h3>
+    <p>Roast whole beets in foil at 200°C for 45–60 minutes. Cube and arrange on watercress with crumbled goat cheese, toasted walnuts, sliced pear, and a balsamic-Dijon dressing. Beets are rich in nitrates linked to improved blood pressure and endurance.</p>
+    <h3>Winter: Citrus, Fennel &amp; Pomegranate Salad</h3>
+    <p>Segment blood oranges, navel oranges, and grapefruit. Shave fennel paper-thin. Scatter pomegranate seeds and toasted pistachios. Dress with olive oil, orange juice, salt, and fresh tarragon. Spectacular color, bright flavor.</p>
+    <div class="benefits-grid">
+      <div class="benefit-item"><div class="icon">&#127807;</div><h4>Spring Superstars</h4><p>Asparagus, peas, radishes, spinach, wild garlic</p></div>
+      <div class="benefit-item"><div class="icon">&#9728;</div><h4>Summer Stars</h4><p>Watermelon, tomatoes, corn, courgette, peaches</p></div>
+      <div class="benefit-item"><div class="icon">&#127809;</div><h4>Autumn Gems</h4><p>Beets, pumpkin, apples, pears, walnuts, figs</p></div>
+      <div class="benefit-item"><div class="icon">&#127885;</div><h4>Winter Heroes</h4><p>Citrus, pomegranate, fennel, radicchio, kale</p></div>
+    </div>
+    <div class="tip-box">"Visit your local farmers' market once a week and let seasonal availability guide your salad. You'll spend less, waste less, and eat better than any meal plan could guarantee."</div>
+  </article>
+
+  <!-- NEWSLETTER -->
+  <div class="newsletter">
+    <h2>Get Fresh Recipes Every Week</h2>
+    <p>Join 48,000 readers who get seasonal recipes, nutrition tips, and meal prep guides delivered every Thursday.</p>
+    <div class="newsletter-form">
+      <input type="email" placeholder="Your email address" aria-label="Email address">
+      <button type="button">Subscribe Free</button>
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="freshsaladrecipestrends.html" class="logo">FreshSalad<span>RecipesTrends</span></a>
+      <p>Expert-written recipes and evidence-based nutrition advice for people who care about what they eat — without the obsession.</p>
+    </div>
+    <div>
+      <h4>Recipes</h4>
+      <ul>
+        <li><a href="#salads">Best Salads Ever</a></li>
+        <li><a href="#snacks">Healthy Snacks</a></li>
+        <li><a href="#dinner">Dinner Recipes</a></li>
+        <li><a href="#breakfast">Breakfast</a></li>
+        <li><a href="#fresh-salads">Fresh Salads</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Topics</h4>
+      <ul>
+        <li><a href="#articles">Meal Prep</a></li>
+        <li><a href="#articles">Plant-Based</a></li>
+        <li><a href="#articles">Weight Management</a></li>
+        <li><a href="#articles">Sports Nutrition</a></li>
+        <li><a href="#articles">Gut Health</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <ul>
+        <li><button class="link-btn" onclick="openPrivacy()">Privacy Policy</button></li>
+        <li><button class="link-btn" onclick="openPrivacy()">Cookie Policy</button></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="editorial-policy.html">Editorial Policy</a></li>
+        <li><a href="sitemap.html">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2024 FreshSaladRecipesTrends.com — All rights reserved.</span>
+    <button class="link-btn" onclick="openPrivacy()">Privacy &amp; Cookie Policy</button>
+  </div>
+</footer>
+
+<script>
+  /* ── Smooth scroll (fixed: skip bare "#" hrefs) ── */
+  document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+    anchor.addEventListener('click', function(e) {
+      var href = this.getAttribute('href');
+      if (!href || href === '#') return;
+      var target = document.querySelector(href);
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  /* ── Cookie bar ── */
+  function closeCookieBar() {
+    var bar = document.getElementById('cookie-bar');
+    if (bar) bar.style.display = 'none';
+  }
+  function acceptCookies() {
+    try { localStorage.setItem('cookieConsent', 'accepted'); } catch(e) {}
+    closeCookieBar();
+  }
+  (function() {
+    try {
+      if (localStorage.getItem('cookieConsent') === 'accepted') {
+        closeCookieBar();
+      }
+    } catch(e) {}
+  })();
+
+  /* ── Privacy modal ── */
+  function openPrivacy() {
+    var overlay = document.getElementById('privacy-overlay');
+    if (overlay) {
+      overlay.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+  }
+  function closePrivacy() {
+    var overlay = document.getElementById('privacy-overlay');
+    if (overlay) {
+      overlay.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+  }
+  document.getElementById('privacy-overlay').addEventListener('click', function(e) {
+    if (e.target === this) closePrivacy();
+  });
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') closePrivacy();
+  });
+</script>
+</body>
+</html>

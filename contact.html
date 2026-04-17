@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | Fresh Salad Recipes Trends</title>
+<meta name="description" content="Get in touch with the Fresh Salad Recipes Trends team. We welcome recipe submissions, partnership enquiries, corrections, and feedback.">
+<meta name="google-site-verification" content="ygaJ3qkDLH6vRzYDwCQPpJN4u8h-9uQRNfhYGFgCSks" />
+<link rel="canonical" href="http://freshsaladrecipestrends.vercel.com/contact.html">
+<link rel="stylesheet" href="shared.css">
+<style>
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin:1.5rem 0;}
+  .contact-card{background:var(--cream);border:1px solid var(--border);border-radius:14px;padding:1.5rem;text-align:center;}
+  .contact-card .icon{font-size:2rem;margin-bottom:0.75rem;}
+  .contact-card h3{font-family:'Playfair Display',serif;font-size:1rem;margin-bottom:0.4rem;color:var(--dark);}
+  .contact-card p{font-size:0.85rem;color:var(--muted);margin:0;}
+  .contact-card a{color:var(--green);text-decoration:none;font-weight:500;}
+  .contact-card a:hover{text-decoration:underline;}
+  .form-group{margin-bottom:1.25rem;}
+  .form-group label{display:block;font-size:0.88rem;font-weight:500;color:var(--dark);margin-bottom:0.4rem;}
+  .form-group input,.form-group textarea,.form-group select{width:100%;padding:0.75rem 1rem;border:1px solid var(--border);border-radius:10px;font-size:0.9rem;font-family:'DM Sans',sans-serif;background:var(--white);color:var(--dark);outline:none;transition:border-color 0.2s;}
+  .form-group input:focus,.form-group textarea:focus,.form-group select:focus{border-color:var(--green-light);}
+  .form-group textarea{min-height:140px;resize:vertical;}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+  .submit-btn{background:var(--green);color:white;border:none;padding:0.85rem 2.5rem;border-radius:999px;font-size:0.95rem;font-weight:500;cursor:pointer;font-family:'DM Sans',sans-serif;transition:background 0.2s,transform 0.2s;width:100%;}
+  .submit-btn:hover{background:#1b4332;transform:translateY(-2px);}
+  .success-msg{display:none;background:var(--green-pale);border:1px solid var(--green-light);border-radius:10px;padding:1rem 1.25rem;font-size:0.9rem;color:var(--green);margin-top:1rem;}
+  .faq-item{border-bottom:1px solid var(--border);padding:1rem 0;}
+  .faq-item:last-child{border-bottom:none;}
+  .faq-item h4{font-size:0.95rem;font-weight:500;color:var(--dark);cursor:pointer;display:flex;justify-content:space-between;align-items:center;}
+  .faq-item p{font-size:0.88rem;color:var(--muted);margin-top:0.5rem;line-height:1.7;}
+  @media(max-width:640px){.contact-grid,.form-row{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<!-- COOKIE BAR -->
+<div id="cookie-bar" role="region" aria-label="Cookie consent">
+  <p>&#127850; We use cookies to improve your experience. Read our <a onclick="openPrivacy()" role="button" tabindex="0">Privacy Policy</a>.</p>
+  <div class="cookie-buttons">
+    <button class="btn-decline" onclick="closeCookieBar()">Decline</button>
+    <button class="btn-accept" onclick="acceptCookies()">Accept All</button>
+  </div>
+</div>
+
+<!-- PRIVACY MODAL -->
+<div id="privacy-overlay" role="dialog" aria-modal="true">
+  <div class="privacy-modal">
+    <button class="close-btn" onclick="closePrivacy()" aria-label="Close">&#x2715;</button>
+    <h1>Privacy Policy</h1>
+    <span class="updated">Last updated: April 17, 2024 &nbsp;|&nbsp; freshsaladrecipestrends.vercel.com</span>
+    <p>Welcome to <strong>Fresh Salad Recipes Trends</strong>. We are committed to protecting your personal information. This policy explains what we collect, how we use it, and your rights.</p>
+    <h2>Information We Collect</h2>
+    <p>We collect usage data (pages visited, browser type, IP address), cookies, and your email address if you subscribe to our newsletter.</p>
+    <h2>Cookies</h2>
+    <p>We use essential cookies (required for site function), analytics cookies (Google Analytics, with consent), and marketing cookies (with consent).</p>
+    <h2>Your Rights</h2>
+    <p>You have the right to access, correct, delete your data, and withdraw consent at any time. Contact us at privacy@freshsaladrecipestrends.vercel.com.</p>
+    <br>
+    <button class="btn-accept" onclick="closePrivacy()" style="width:100%;">Close</button>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="logo">FreshSalad<span>RecipesTrends</span></a>
+  <ul>
+    <li><a href="index.html#salads">Salads</a></li>
+    <li><a href="index.html#snacks">Snacks</a></li>
+    <li><a href="index.html#dinner">Dinner</a></li>
+    <li><a href="index.html#breakfast">Breakfast</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+    <li><a href="sitemap.html">Sitemap</a></li>
+  </ul>
+</nav>
+
+<div class="page-hero">
+  <h1>&#128140; Contact Us</h1>
+  <p>Got a question, recipe tip, or partnership idea? We'd love to hear from you.</p>
+</div>
+
+<div class="breadcrumb">
+  <a href="index.html">Home</a> &rsaquo; Contact Us
+</div>
+
+<div class="container">
+
+  <!-- CONTACT CARDS -->
+  <div class="page-card">
+    <h2>Ways to Reach Us</h2>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="icon">&#9993;</div>
+        <h3>General Enquiries</h3>
+        <p><a href="mailto:hello@freshsaladrecipestrends.vercel.com">hello@freshsaladrecipestrends.vercel.com</a></p>
+        <p style="margin-top:0.4rem;">We reply within 2 business days.</p>
+      </div>
+      <div class="contact-card">
+        <div class="icon">&#128140;</div>
+        <h3>Recipe Submissions</h3>
+        <p><a href="mailto:recipes@freshsaladrecipestrends.vercel.com">recipes@freshsaladrecipestrends.vercel.com</a></p>
+        <p style="margin-top:0.4rem;">Share your original recipe with our team.</p>
+      </div>
+      <div class="contact-card">
+        <div class="icon">&#128200;</div>
+        <h3>Partnerships &amp; Advertising</h3>
+        <p><a href="mailto:partnerships@freshsaladrecipestrends.vercel.com">partnerships@freshsaladrecipestrends.vercel.com</a></p>
+        <p style="margin-top:0.4rem;">Brand collaborations and sponsored content.</p>
+      </div>
+      <div class="contact-card">
+        <div class="icon">&#128737;</div>
+        <h3>Corrections &amp; Errors</h3>
+        <p><a href="mailto:corrections@freshsaladrecipestrends.vercel.com">corrections@freshsaladrecipestrends.vercel.com</a></p>
+        <p style="margin-top:0.4rem;">Help us keep our content accurate.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACT FORM -->
+  <div class="page-card">
+    <h2>Send Us a Message</h2>
+    <p>Fill in the form below and a member of our team will get back to you within 2 business days. Fields marked * are required.</p>
+
+    <div style="margin-top:1.5rem;">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fname">First name *</label>
+          <input type="text" id="fname" placeholder="Your first name" required>
+        </div>
+        <div class="form-group">
+          <label for="lname">Last name *</label>
+          <input type="text" id="lname" placeholder="Your last name" required>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="email">Email address *</label>
+        <input type="email" id="email" placeholder="you@example.com" required>
+      </div>
+      <div class="form-group">
+        <label for="subject">Subject *</label>
+        <select id="subject">
+          <option value="">— Please select —</option>
+          <option>General question</option>
+          <option>Recipe submission</option>
+          <option>Partnership or advertising</option>
+          <option>Correction or error report</option>
+          <option>Newsletter</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="message">Message *</label>
+        <textarea id="message" placeholder="Tell us what's on your mind…"></textarea>
+      </div>
+      <button class="submit-btn" type="button" onclick="submitForm()">Send Message &#8594;</button>
+      <div class="success-msg" id="success-msg">
+        &#10003; &nbsp; Thank you! Your message has been received. We'll be in touch within 2 business days.
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="page-card">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <h4>Can I submit my own recipe to be featured?</h4>
+      <p>Yes! We love hearing from our community. Email your original recipe with a short description and any photos to recipes@freshsaladrecipestrends.vercel.com. Our editorial team reviews all submissions and will contact you if selected.</p>
+    </div>
+    <div class="faq-item">
+      <h4>Do you offer sponsored content or brand partnerships?</h4>
+      <p>We do work with brands that align with our values around healthy, wholesome eating. All sponsored content is clearly labelled in accordance with advertising standards. Email partnerships@freshsaladrecipestrends.vercel.com for our media kit.</p>
+    </div>
+    <div class="faq-item">
+      <h4>I found an error in one of your recipes. What should I do?</h4>
+      <p>Please email corrections@freshsaladrecipestrends.vercel.com with the article title and the specific error. We take accuracy seriously and will correct mistakes promptly with a note at the top of the article.</p>
+    </div>
+    <div class="faq-item">
+      <h4>How do I unsubscribe from the newsletter?</h4>
+      <p>Every newsletter email includes an unsubscribe link at the bottom. Click it and you'll be removed from our mailing list within 24 hours. You can also email hello@freshsaladrecipestrends.vercel.com with the subject line "Unsubscribe".</p>
+    </div>
+    <div class="faq-item">
+      <h4>Are your recipes reviewed by nutrition professionals?</h4>
+      <p>Yes. All nutritional information and health claims on our site are reviewed by our team of registered dietitians before publication. See our <a href="editorial-policy.html">Editorial Policy</a> for full details.</p>
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">FreshSalad<span>RecipesTrends</span></a>
+      <p>Expert-written recipes and evidence-based nutrition advice for people who care about what they eat.</p>
+    </div>
+    <div>
+      <h4>Recipes</h4>
+      <ul>
+        <li><a href="index.html#salads">Best Salads Ever</a></li>
+        <li><a href="index.html#snacks">Healthy Snacks</a></li>
+        <li><a href="index.html#dinner">Dinner Recipes</a></li>
+        <li><a href="index.html#breakfast">Breakfast</a></li>
+        <li><a href="index.html#fresh-salads">Fresh Salads</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Topics</h4>
+      <ul>
+        <li><a href="index.html">Meal Prep</a></li>
+        <li><a href="index.html">Plant-Based</a></li>
+        <li><a href="index.html">Sports Nutrition</a></li>
+        <li><a href="index.html">Gut Health</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="editorial-policy.html">Editorial Policy</a></li>
+        <li><a href="sitemap.html">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2024 FreshSaladRecipesTrends — All rights reserved.</span>
+    <span>freshsaladrecipestrends.vercel.com</span>
+  </div>
+</footer>
+
+<script>
+  function closeCookieBar(){var b=document.getElementById('cookie-bar');if(b)b.style.display='none';}
+  function acceptCookies(){try{localStorage.setItem('cookieConsent','accepted');}catch(e){}closeCookieBar();}
+  function openPrivacy(){var o=document.getElementById('privacy-overlay');if(o){o.classList.add('open');document.body.style.overflow='hidden';}}
+  function closePrivacy(){var o=document.getElementById('privacy-overlay');if(o){o.classList.remove('open');document.body.style.overflow='';}}
+  document.getElementById('privacy-overlay').addEventListener('click',function(e){if(e.target===this)closePrivacy();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closePrivacy();});
+  (function(){try{if(localStorage.getItem('cookieConsent')==='accepted')closeCookieBar();}catch(e){}})();
+  function submitForm(){
+    var f=document.getElementById('fname').value, e=document.getElementById('email').value, m=document.getElementById('message').value;
+    if(!f||!e||!m){alert('Please fill in all required fields.');return;}
+    document.getElementById('success-msg').style.display='block';
+  }
+</script>
+</body>
+</html>
